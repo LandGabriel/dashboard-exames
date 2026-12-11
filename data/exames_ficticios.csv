@@ -1,0 +1,201 @@
+id_exame,id_paciente_ficticio,data_coleta,setor,exame,unidade,valor,valor_referencia,alterado,tempo_liberacao_horas,status
+EX-0001,PAC-014,2026-11-10,Centro Cirúrgico,Glicemia de jejum,mg/dL,77.1,70 - 99,não,8.4,liberado
+EX-0002,PAC-065,2026-11-28,Centro Cirúrgico,Glicemia de jejum,mg/dL,70.9,70 - 99,não,12.1,liberado
+EX-0003,PAC-029,2026-11-27,UTI,Hemácias,milhões/mm³,5.3,4.0 - 6.0,não,27.1,liberado
+EX-0004,PAC-055,2026-12-05,Enfermaria,Creatinina,mg/dL,1.1,0.6 - 1.2,não,9.3,liberado
+EX-0005,PAC-049,2026-11-14,Emergência,Creatinina,mg/dL,1.1,0.6 - 1.2,não,6.7,liberado
+EX-0006,PAC-059,2026-12-07,Centro Cirúrgico,Hemoglobina glicada,%,4.6,4.0 - 5.6,não,4.0,liberado
+EX-0007,PAC-080,2026-12-09,Enfermaria,Glicemia de jejum,mg/dL,86.0,70 - 99,não,40.2,liberado
+EX-0008,PAC-011,2026-12-02,Ambulatório,TSH,mUI/L,7.34,0.4 - 4.0,sim,37.6,liberado
+EX-0009,PAC-048,2026-11-22,Enfermaria,Glicemia de jejum,mg/dL,88.4,70 - 99,não,18.8,liberado
+EX-0010,PAC-078,2026-12-01,Ambulatório,TSH,mUI/L,3.68,0.4 - 4.0,não,31.8,liberado
+EX-0011,PAC-072,2026-11-15,Ambulatório,TSH,mUI/L,1.42,0.4 - 4.0,não,44.6,liberado
+EX-0012,PAC-041,2026-12-06,UTI,Hemoglobina glicada,%,4.3,4.0 - 5.6,não,39.8,liberado
+EX-0013,PAC-041,2026-11-12,Ambulatório,Creatinina,mg/dL,1.2,0.6 - 1.2,não,42.3,liberado
+EX-0014,PAC-019,2026-11-22,Enfermaria,Urina tipo I,—,Normal,Normal,não,31.6,liberado
+EX-0015,PAC-055,2026-11-17,Centro Cirúrgico,Colesterol total,mg/dL,162.6,120 - 199,não,36.4,liberado
+EX-0016,PAC-012,2026-11-21,Emergência,PCR,mg/L,4.9,0.0 - 5.0,não,25.4,liberado
+EX-0017,PAC-009,2026-11-14,UTI,Glicemia de jejum,mg/dL,93.0,70 - 99,não,21.4,liberado
+EX-0018,PAC-002,2026-11-29,Emergência,PCR,mg/L,2.7,0.0 - 5.0,não,46.7,liberado
+EX-0019,PAC-059,2026-12-04,Emergência,Creatinina,mg/dL,0.7,0.6 - 1.2,não,22.0,liberado
+EX-0020,PAC-039,2026-11-26,Centro Cirúrgico,Creatinina,mg/dL,0.9,0.6 - 1.2,não,6.9,liberado
+EX-0021,PAC-068,2026-11-14,Emergência,TSH,mUI/L,1.05,0.4 - 4.0,não,45.9,liberado
+EX-0022,PAC-040,2026-11-25,Ambulatório,Hemoglobina glicada,%,8.3,4.0 - 5.6,sim,42.4,liberado
+EX-0023,PAC-063,2026-11-17,Emergência,Hemácias,milhões/mm³,5.9,4.0 - 6.0,não,5.9,liberado
+EX-0024,PAC-068,2026-11-14,Centro Cirúrgico,Colesterol total,mg/dL,194.8,120 - 199,não,9.6,liberado
+EX-0025,PAC-026,2026-12-10,Enfermaria,PCR,mg/L,2.7,0.0 - 5.0,não,35.6,liberado
+EX-0026,PAC-016,2026-12-01,Ambulatório,PCR,mg/L,2.3,0.0 - 5.0,não,25.8,liberado
+EX-0027,PAC-029,2026-11-12,Emergência,TSH,mUI/L,2.5,0.4 - 4.0,não,12.6,liberado
+EX-0028,PAC-043,2026-12-02,Emergência,Glicemia de jejum,mg/dL,76.6,70 - 99,não,43.6,liberado
+EX-0029,PAC-074,2026-11-18,Centro Cirúrgico,TSH,mUI/L,1.23,0.4 - 4.0,não,8.1,liberado
+EX-0030,PAC-025,2026-11-17,Emergência,Urina tipo I,—,Normal,Normal,não,39.1,liberado
+EX-0031,PAC-007,2026-12-01,Emergência,Glicemia de jejum,mg/dL,82.3,70 - 99,não,23.5,liberado
+EX-0032,PAC-025,2026-11-22,Ambulatório,Hemácias,milhões/mm³,5.6,4.0 - 6.0,não,7.0,liberado
+EX-0033,PAC-032,2026-11-14,Emergência,Urina tipo I,—,Normal,Normal,não,14.8,liberado
+EX-0034,PAC-007,2026-12-05,Centro Cirúrgico,Urina tipo I,—,Normal,Normal,não,27.3,liberado
+EX-0035,PAC-063,2026-11-12,UTI,Hemácias,milhões/mm³,5.7,4.0 - 6.0,não,9.7,liberado
+EX-0036,PAC-050,2026-12-07,Enfermaria,TSH,mUI/L,0.7,0.4 - 4.0,não,19.4,liberado
+EX-0037,PAC-072,2026-11-19,UTI,Urina tipo I,—,Normal,Normal,não,46.0,liberado
+EX-0038,PAC-070,2026-11-16,Emergência,Colesterol total,mg/dL,196.5,120 - 199,não,28.6,liberado
+EX-0039,PAC-068,2026-11-11,Ambulatório,Hemoglobina glicada,%,7.0,4.0 - 5.6,sim,44.3,liberado
+EX-0040,PAC-009,2026-12-10,Ambulatório,Hemácias,milhões/mm³,5.7,4.0 - 6.0,não,5.2,liberado
+EX-0041,PAC-006,2026-11-13,Centro Cirúrgico,PCR,mg/L,2.9,0.0 - 5.0,não,28.6,liberado
+EX-0042,PAC-034,2026-11-23,Ambulatório,Glicemia de jejum,mg/dL,86.4,70 - 99,não,16.6,liberado
+EX-0043,PAC-059,2026-11-17,Enfermaria,Hemoglobina glicada,%,4.4,4.0 - 5.6,não,31.7,liberado
+EX-0044,PAC-010,2026-11-10,Centro Cirúrgico,Glicemia de jejum,mg/dL,99.0,70 - 99,não,47.8,liberado
+EX-0045,PAC-032,2026-11-26,Enfermaria,TSH,mUI/L,3.67,0.4 - 4.0,não,42.5,liberado
+EX-0046,PAC-068,2026-11-15,Emergência,Creatinina,mg/dL,0.9,0.6 - 1.2,não,15.9,liberado
+EX-0047,PAC-015,2026-12-09,Emergência,Creatinina,mg/dL,1.2,0.6 - 1.2,não,8.2,liberado
+EX-0048,PAC-034,2026-11-18,Centro Cirúrgico,Colesterol total,mg/dL,136.6,120 - 199,não,17.8,liberado
+EX-0049,PAC-012,2026-11-18,UTI,Urina tipo I,—,Normal,Normal,não,40.9,liberado
+EX-0050,PAC-034,2026-11-11,Ambulatório,Creatinina,mg/dL,1.8,0.6 - 1.2,sim,31.3,liberado
+EX-0051,PAC-015,2026-11-27,Emergência,Urina tipo I,—,Normal,Normal,não,27.8,liberado
+EX-0052,PAC-056,2026-11-27,Ambulatório,Colesterol total,mg/dL,249.4,120 - 199,sim,27.4,liberado
+EX-0053,PAC-006,2026-11-19,Enfermaria,Hemácias,milhões/mm³,5.9,4.0 - 6.0,não,46.7,liberado
+EX-0054,PAC-053,2026-12-01,Centro Cirúrgico,TSH,mUI/L,0.85,0.4 - 4.0,não,37.9,liberado
+EX-0055,PAC-023,2026-12-09,UTI,Colesterol total,mg/dL,188.3,120 - 199,não,46.9,liberado
+EX-0056,PAC-032,2026-11-15,Enfermaria,Hemácias,milhões/mm³,4.7,4.0 - 6.0,não,44.8,liberado
+EX-0057,PAC-061,2026-12-05,Ambulatório,Colesterol total,mg/dL,150.2,120 - 199,não,3.8,liberado
+EX-0058,PAC-030,2026-12-06,Ambulatório,TSH,mUI/L,1.69,0.4 - 4.0,não,39.7,liberado
+EX-0059,PAC-036,2026-12-01,Enfermaria,Hemácias,milhões/mm³,4.7,4.0 - 6.0,não,41.8,liberado
+EX-0060,PAC-015,2026-12-01,Enfermaria,PCR,mg/L,2.7,0.0 - 5.0,não,45.2,liberado
+EX-0061,PAC-056,2026-11-28,Enfermaria,Colesterol total,mg/dL,141.0,120 - 199,não,7.0,liberado
+EX-0062,PAC-074,2026-11-23,Ambulatório,Hemoglobina glicada,%,4.9,4.0 - 5.6,não,19.7,liberado
+EX-0063,PAC-069,2026-11-11,Ambulatório,Creatinina,mg/dL,0.6,0.6 - 1.2,não,44.6,liberado
+EX-0064,PAC-041,2026-11-23,Emergência,Hemoglobina glicada,%,7.6,4.0 - 5.6,sim,17.2,liberado
+EX-0065,PAC-038,2026-11-26,Centro Cirúrgico,Creatinina,mg/dL,0.8,0.6 - 1.2,não,20.5,liberado
+EX-0066,PAC-023,2026-11-16,Centro Cirúrgico,Colesterol total,mg/dL,194.3,120 - 199,não,33.2,liberado
+EX-0067,PAC-056,2026-11-22,Centro Cirúrgico,Creatinina,mg/dL,0.6,0.6 - 1.2,não,15.2,liberado
+EX-0068,PAC-022,2026-11-24,Emergência,Hemoglobina glicada,%,5.1,4.0 - 5.6,não,25.5,liberado
+EX-0069,PAC-031,2026-11-26,Enfermaria,Creatinina,mg/dL,1.0,0.6 - 1.2,não,6.3,liberado
+EX-0070,PAC-061,2026-12-05,Centro Cirúrgico,TSH,mUI/L,0.58,0.4 - 4.0,não,13.3,liberado
+EX-0071,PAC-050,2026-11-24,UTI,Glicemia de jejum,mg/dL,88.3,70 - 99,não,10.9,liberado
+EX-0072,PAC-014,2026-11-17,UTI,PCR,mg/L,34.6,0.0 - 5.0,sim,43.1,liberado
+EX-0073,PAC-072,2026-11-15,Ambulatório,TSH,mUI/L,2.87,0.4 - 4.0,não,23.4,liberado
+EX-0074,PAC-072,2026-11-24,Centro Cirúrgico,Glicemia de jejum,mg/dL,129.2,70 - 99,sim,26.4,liberado
+EX-0075,PAC-065,2026-12-10,UTI,Hemoglobina glicada,%,4.8,4.0 - 5.6,não,39.5,liberado
+EX-0076,PAC-058,2026-12-08,Enfermaria,Urina tipo I,—,Normal,Normal,não,41.6,liberado
+EX-0077,PAC-031,2026-12-06,Enfermaria,TSH,mUI/L,3.1,0.4 - 4.0,não,26.0,liberado
+EX-0078,PAC-043,2026-11-12,Enfermaria,Urina tipo I,—,Normal,Normal,não,12.8,liberado
+EX-0079,PAC-028,2026-11-14,Emergência,Glicemia de jejum,mg/dL,124.8,70 - 99,sim,9.0,liberado
+EX-0080,PAC-054,2026-11-23,UTI,PCR,mg/L,2.4,0.0 - 5.0,não,4.9,liberado
+EX-0081,PAC-046,2026-12-07,Enfermaria,Hemácias,milhões/mm³,5.2,4.0 - 6.0,não,23.9,liberado
+EX-0082,PAC-070,2026-12-07,Centro Cirúrgico,PCR,mg/L,4.1,0.0 - 5.0,não,26.8,liberado
+EX-0083,PAC-044,2026-11-25,UTI,TSH,mUI/L,1.98,0.4 - 4.0,não,3.3,liberado
+EX-0084,PAC-004,2026-12-06,UTI,Colesterol total,mg/dL,130.1,120 - 199,não,30.6,liberado
+EX-0085,PAC-007,2026-11-12,Enfermaria,Hemácias,milhões/mm³,4.3,4.0 - 6.0,não,23.2,liberado
+EX-0086,PAC-049,2026-11-20,Enfermaria,PCR,mg/L,1.7,0.0 - 5.0,não,37.0,liberado
+EX-0087,PAC-007,2026-11-18,Enfermaria,PCR,mg/L,2.4,0.0 - 5.0,não,36.5,liberado
+EX-0088,PAC-004,2026-11-30,Ambulatório,TSH,mUI/L,8.79,0.4 - 4.0,sim,3.9,liberado
+EX-0089,PAC-015,2026-12-06,Centro Cirúrgico,TSH,mUI/L,4.85,0.4 - 4.0,sim,7.8,liberado
+EX-0090,PAC-078,2026-11-24,Emergência,TSH,mUI/L,3.11,0.4 - 4.0,não,9.7,liberado
+EX-0091,PAC-074,2026-12-10,UTI,Colesterol total,mg/dL,165.7,120 - 199,não,44.7,liberado
+EX-0092,PAC-032,2026-12-10,Emergência,PCR,mg/L,0.6,0.0 - 5.0,não,33.8,liberado
+EX-0093,PAC-073,2026-12-07,Emergência,Creatinina,mg/dL,1.1,0.6 - 1.2,não,38.6,liberado
+EX-0094,PAC-044,2026-11-27,Emergência,Hemoglobina glicada,%,4.7,4.0 - 5.6,não,25.3,liberado
+EX-0095,PAC-059,2026-12-06,Ambulatório,PCR,mg/L,2.2,0.0 - 5.0,não,18.7,liberado
+EX-0096,PAC-069,2026-11-15,UTI,PCR,mg/L,4.7,0.0 - 5.0,não,14.4,liberado
+EX-0097,PAC-042,2026-11-23,Ambulatório,Urina tipo I,—,Normal,Normal,não,29.3,liberado
+EX-0098,PAC-079,2026-11-18,UTI,Glicemia de jejum,mg/dL,77.1,70 - 99,não,23.4,liberado
+EX-0099,PAC-046,2026-11-10,Enfermaria,Hemoglobina glicada,%,4.7,4.0 - 5.6,não,24.4,liberado
+EX-0100,PAC-002,2026-11-18,Centro Cirúrgico,Hemoglobina glicada,%,5.2,4.0 - 5.6,não,14.7,liberado
+EX-0101,PAC-031,2026-11-12,UTI,TSH,mUI/L,1.88,0.4 - 4.0,não,27.5,liberado
+EX-0102,PAC-029,2026-11-24,UTI,Urina tipo I,—,Normal,Normal,não,6.3,liberado
+EX-0103,PAC-045,2026-11-19,UTI,TSH,mUI/L,1.75,0.4 - 4.0,não,27.5,liberado
+EX-0104,PAC-016,2026-11-21,Ambulatório,Hemoglobina glicada,%,4.6,4.0 - 5.6,não,13.6,liberado
+EX-0105,PAC-025,2026-11-13,Ambulatório,Hemoglobina glicada,%,5.5,4.0 - 5.6,não,33.7,liberado
+EX-0106,PAC-068,2026-11-18,Centro Cirúrgico,Urina tipo I,—,Normal,Normal,não,46.9,liberado
+EX-0107,PAC-039,2026-11-13,Emergência,Creatinina,mg/dL,0.8,0.6 - 1.2,não,18.6,liberado
+EX-0108,PAC-017,2026-11-18,UTI,Colesterol total,mg/dL,214.9,120 - 199,sim,15.4,liberado
+EX-0109,PAC-044,2026-12-07,Ambulatório,Glicemia de jejum,mg/dL,119.4,70 - 99,sim,24.0,liberado
+EX-0110,PAC-052,2026-11-18,UTI,Hemácias,milhões/mm³,5.0,4.0 - 6.0,não,39.8,liberado
+EX-0111,PAC-073,2026-11-28,Enfermaria,Glicemia de jejum,mg/dL,71.6,70 - 99,não,8.9,liberado
+EX-0112,PAC-080,2026-11-17,Ambulatório,Glicemia de jejum,mg/dL,145.6,70 - 99,sim,29.9,liberado
+EX-0113,PAC-055,2026-11-24,Enfermaria,PCR,mg/L,1.6,0.0 - 5.0,não,29.1,liberado
+EX-0114,PAC-028,2026-11-29,Enfermaria,Hemácias,milhões/mm³,4.2,4.0 - 6.0,não,37.1,liberado
+EX-0115,PAC-053,2026-11-15,UTI,Glicemia de jejum,mg/dL,86.0,70 - 99,não,9.2,liberado
+EX-0116,PAC-037,2026-11-19,UTI,Urina tipo I,—,Alterado,Normal,sim,15.3,liberado
+EX-0117,PAC-076,2026-12-01,Ambulatório,Glicemia de jejum,mg/dL,77.7,70 - 99,não,38.4,liberado
+EX-0118,PAC-019,2026-11-13,Emergência,PCR,mg/L,3.2,0.0 - 5.0,não,43.8,liberado
+EX-0119,PAC-037,2026-11-15,UTI,Hemácias,milhões/mm³,5.2,4.0 - 6.0,não,39.9,liberado
+EX-0120,PAC-065,2026-11-24,Centro Cirúrgico,Glicemia de jejum,mg/dL,90.3,70 - 99,não,45.4,liberado
+EX-0121,PAC-056,2026-11-24,Enfermaria,Urina tipo I,—,Alterado,Normal,sim,3.8,liberado
+EX-0122,PAC-074,2026-11-10,Centro Cirúrgico,Creatinina,mg/dL,1.9,0.6 - 1.2,sim,40.5,liberado
+EX-0123,PAC-023,2026-12-04,UTI,Hemácias,milhões/mm³,4.5,4.0 - 6.0,não,3.9,liberado
+EX-0124,PAC-056,2026-12-09,UTI,Urina tipo I,—,Normal,Normal,não,47.9,liberado
+EX-0125,PAC-021,2026-11-25,Enfermaria,Glicemia de jejum,mg/dL,79.7,70 - 99,não,32.8,liberado
+EX-0126,PAC-071,2026-12-02,Emergência,PCR,mg/L,3.3,0.0 - 5.0,não,20.4,liberado
+EX-0127,PAC-052,2026-11-12,Centro Cirúrgico,Urina tipo I,—,Normal,Normal,não,16.9,liberado
+EX-0128,PAC-067,2026-12-01,Enfermaria,Hemácias,milhões/mm³,4.9,4.0 - 6.0,não,4.5,liberado
+EX-0129,PAC-035,2026-11-30,Centro Cirúrgico,Urina tipo I,—,Normal,Normal,não,4.4,liberado
+EX-0130,PAC-004,2026-12-09,Centro Cirúrgico,Colesterol total,mg/dL,189.6,120 - 199,não,24.3,liberado
+EX-0131,PAC-012,2026-12-02,Ambulatório,TSH,mUI/L,2.37,0.4 - 4.0,não,27.4,liberado
+EX-0132,PAC-038,2026-11-24,Centro Cirúrgico,Glicemia de jejum,mg/dL,88.8,70 - 99,não,9.1,liberado
+EX-0133,PAC-071,2026-11-23,Ambulatório,Creatinina,mg/dL,1.2,0.6 - 1.2,não,13.2,liberado
+EX-0134,PAC-009,2026-11-16,Enfermaria,PCR,mg/L,2.6,0.0 - 5.0,não,42.4,liberado
+EX-0135,PAC-037,2026-11-20,Enfermaria,PCR,mg/L,2.6,0.0 - 5.0,não,39.7,liberado
+EX-0136,PAC-045,2026-12-07,Enfermaria,Urina tipo I,—,Normal,Normal,não,26.8,liberado
+EX-0137,PAC-031,2026-11-24,Centro Cirúrgico,PCR,mg/L,4.3,0.0 - 5.0,não,47.1,liberado
+EX-0138,PAC-061,2026-11-17,UTI,PCR,mg/L,2.1,0.0 - 5.0,não,16.6,liberado
+EX-0139,PAC-005,2026-12-01,Ambulatório,PCR,mg/L,3.3,0.0 - 5.0,não,9.0,liberado
+EX-0140,PAC-059,2026-12-07,Emergência,Hemoglobina glicada,%,8.1,4.0 - 5.6,sim,6.6,liberado
+EX-0141,PAC-034,2026-11-23,Enfermaria,Colesterol total,mg/dL,196.6,120 - 199,não,5.4,liberado
+EX-0142,PAC-069,2026-11-30,UTI,PCR,mg/L,19.2,0.0 - 5.0,sim,33.0,liberado
+EX-0143,PAC-005,2026-11-30,Centro Cirúrgico,Hemoglobina glicada,%,5.3,4.0 - 5.6,não,42.1,liberado
+EX-0144,PAC-012,2026-11-17,UTI,Glicemia de jejum,mg/dL,96.7,70 - 99,não,47.9,liberado
+EX-0145,PAC-039,2026-12-04,Emergência,Glicemia de jejum,mg/dL,95.3,70 - 99,não,22.4,liberado
+EX-0146,PAC-019,2026-11-20,Ambulatório,Hemácias,milhões/mm³,4.6,4.0 - 6.0,não,19.2,liberado
+EX-0147,PAC-079,2026-11-28,UTI,PCR,mg/L,1.0,0.0 - 5.0,não,10.1,liberado
+EX-0148,PAC-033,2026-11-25,UTI,TSH,mUI/L,0.99,0.4 - 4.0,não,23.2,liberado
+EX-0149,PAC-070,2026-12-01,Ambulatório,Creatinina,mg/dL,1.8,0.6 - 1.2,sim,43.5,liberado
+EX-0150,PAC-055,2026-11-24,Enfermaria,Glicemia de jejum,mg/dL,98.6,70 - 99,não,15.8,liberado
+EX-0151,PAC-062,2026-12-07,Emergência,Urina tipo I,—,Normal,Normal,não,48.0,liberado
+EX-0152,PAC-038,2026-11-22,Emergência,TSH,mUI/L,2.45,0.4 - 4.0,não,47.7,liberado
+EX-0153,PAC-007,2026-11-18,Centro Cirúrgico,PCR,mg/L,42.2,0.0 - 5.0,sim,37.8,liberado
+EX-0154,PAC-030,2026-12-06,Centro Cirúrgico,Urina tipo I,—,Normal,Normal,não,15.2,liberado
+EX-0155,PAC-018,2026-11-17,Emergência,Hemoglobina glicada,%,5.1,4.0 - 5.6,não,33.2,liberado
+EX-0156,PAC-017,2026-11-19,Emergência,Hemácias,milhões/mm³,4.1,4.0 - 6.0,não,18.8,liberado
+EX-0157,PAC-070,2026-11-20,Enfermaria,Creatinina,mg/dL,0.7,0.6 - 1.2,não,8.1,liberado
+EX-0158,PAC-038,2026-12-06,Enfermaria,Creatinina,mg/dL,1.1,0.6 - 1.2,não,45.4,liberado
+EX-0159,PAC-051,2026-11-24,Centro Cirúrgico,Glicemia de jejum,mg/dL,74.1,70 - 99,não,46.5,liberado
+EX-0160,PAC-059,2026-11-12,Enfermaria,Hemoglobina glicada,%,4.2,4.0 - 5.6,não,26.7,liberado
+EX-0161,PAC-030,2026-11-28,UTI,Creatinina,mg/dL,1.0,0.6 - 1.2,não,19.1,liberado
+EX-0162,PAC-029,2026-11-29,Emergência,Hemácias,milhões/mm³,5.1,4.0 - 6.0,não,44.1,liberado
+EX-0163,PAC-015,2026-12-09,Ambulatório,Urina tipo I,—,Normal,Normal,não,31.9,liberado
+EX-0164,PAC-031,2026-12-10,Centro Cirúrgico,Hemácias,milhões/mm³,9.6,4.0 - 6.0,sim,7.3,liberado
+EX-0165,PAC-070,2026-11-22,UTI,Colesterol total,mg/dL,173.0,120 - 199,não,36.2,liberado
+EX-0166,PAC-053,2026-12-08,Enfermaria,Colesterol total,mg/dL,127.8,120 - 199,não,24.5,liberado
+EX-0167,PAC-047,2026-12-02,Emergência,Hemácias,milhões/mm³,4.9,4.0 - 6.0,não,45.7,liberado
+EX-0168,PAC-036,2026-11-27,Ambulatório,Hemoglobina glicada,%,5.1,4.0 - 5.6,não,4.8,liberado
+EX-0169,PAC-077,2026-12-10,Emergência,Glicemia de jejum,mg/dL,83.2,70 - 99,não,32.5,liberado
+EX-0170,PAC-027,2026-12-05,Emergência,Hemácias,milhões/mm³,6.0,4.0 - 6.0,não,38.2,liberado
+EX-0171,PAC-019,2026-11-28,Centro Cirúrgico,TSH,mUI/L,3.46,0.4 - 4.0,não,17.1,liberado
+EX-0172,PAC-033,2026-11-18,Ambulatório,Hemácias,milhões/mm³,4.3,4.0 - 6.0,não,8.0,liberado
+EX-0173,PAC-031,2026-12-01,Centro Cirúrgico,Glicemia de jejum,mg/dL,73.8,70 - 99,não,18.5,liberado
+EX-0174,PAC-068,2026-11-10,Emergência,Hemoglobina glicada,%,5.8,4.0 - 5.6,sim,36.1,liberado
+EX-0175,PAC-058,2026-11-25,Centro Cirúrgico,Glicemia de jejum,mg/dL,80.5,70 - 99,não,29.3,liberado
+EX-0176,PAC-067,2026-12-10,Enfermaria,TSH,mUI/L,2.97,0.4 - 4.0,não,43.8,liberado
+EX-0177,PAC-062,2026-11-30,UTI,Urina tipo I,—,Normal,Normal,não,4.8,liberado
+EX-0178,PAC-011,2026-12-01,Enfermaria,PCR,mg/L,35.7,0.0 - 5.0,sim,22.4,liberado
+EX-0179,PAC-042,2026-11-12,UTI,Colesterol total,mg/dL,277.3,120 - 199,sim,28.9,liberado
+EX-0180,PAC-015,2026-11-24,Centro Cirúrgico,Creatinina,mg/dL,0.9,0.6 - 1.2,não,38.5,liberado
+EX-0181,PAC-059,2026-11-23,UTI,TSH,mUI/L,1.28,0.4 - 4.0,não,17.6,liberado
+EX-0182,PAC-048,2026-12-03,Ambulatório,PCR,mg/L,23.4,0.0 - 5.0,sim,32.6,liberado
+EX-0183,PAC-056,2026-11-12,Emergência,Urina tipo I,—,Alterado,Normal,sim,5.9,liberado
+EX-0184,PAC-072,2026-12-05,Enfermaria,Hemoglobina glicada,%,5.9,4.0 - 5.6,sim,46.0,liberado
+EX-0185,PAC-007,2026-11-23,Enfermaria,Glicemia de jejum,mg/dL,89.3,70 - 99,não,36.5,liberado
+EX-0186,PAC-062,2026-11-21,Ambulatório,Creatinina,mg/dL,1.6,0.6 - 1.2,sim,9.1,liberado
+EX-0187,PAC-074,2026-11-21,Ambulatório,Glicemia de jejum,mg/dL,80.7,70 - 99,não,37.1,liberado
+EX-0188,PAC-072,2026-12-07,Emergência,PCR,mg/L,3.8,0.0 - 5.0,não,30.6,liberado
+EX-0189,PAC-044,2026-11-10,Enfermaria,Creatinina,mg/dL,1.0,0.6 - 1.2,não,16.2,liberado
+EX-0190,PAC-019,2026-11-15,Emergência,Hemácias,milhões/mm³,5.1,4.0 - 6.0,não,20.4,liberado
+EX-0191,PAC-021,2026-12-03,Enfermaria,Glicemia de jejum,mg/dL,80.9,70 - 99,não,22.9,liberado
+EX-0192,PAC-007,2026-12-03,Ambulatório,Creatinina,mg/dL,1.2,0.6 - 1.2,não,29.4,liberado
+EX-0193,PAC-055,2026-12-04,UTI,Colesterol total,mg/dL,173.2,120 - 199,não,14.5,liberado
+EX-0194,PAC-015,2026-11-23,Enfermaria,Urina tipo I,—,Normal,Normal,não,36.7,liberado
+EX-0195,PAC-040,2026-11-13,Emergência,PCR,mg/L,3.4,0.0 - 5.0,não,24.4,liberado
+EX-0196,PAC-028,2026-11-22,Ambulatório,TSH,mUI/L,0.69,0.4 - 4.0,não,11.4,liberado
+EX-0197,PAC-023,2026-11-19,Ambulatório,Creatinina,mg/dL,0.6,0.6 - 1.2,não,36.4,liberado
+EX-0198,PAC-046,2026-11-27,Emergência,PCR,mg/L,2.6,0.0 - 5.0,não,40.3,liberado
+EX-0199,PAC-010,2026-12-07,Enfermaria,PCR,mg/L,2.3,0.0 - 5.0,não,23.1,liberado
+EX-0200,PAC-052,2026-11-28,Emergência,PCR,mg/L,3.2,0.0 - 5.0,não,15.3,liberado

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.pbix
+*.xlsx
+.DS_Store
